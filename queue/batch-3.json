@@ -1261,7 +1261,11 @@
         }
       ],
       "approved": true,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-08T06:37:51Z",
+      "published_date": "2026-12-08",
+      "ig_media_id": "17992609308077172",
+      "permalink": "https://www.instagram.com/p/DgrYIy_lecI/"
     },
     {
       "id": "2026-11-07-credit-rating",
