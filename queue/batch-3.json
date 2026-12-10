@@ -1510,7 +1510,11 @@
         }
       ],
       "approved": true,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-10T07:19:05Z",
+      "published_date": "2026-12-10",
+      "ig_media_id": "17867876862695661",
+      "permalink": "https://www.instagram.com/p/DgwmduPEQSD/"
     },
     {
       "id": "2026-11-09-inverted-yield-curve",
