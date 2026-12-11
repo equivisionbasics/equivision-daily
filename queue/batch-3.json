@@ -1647,7 +1647,11 @@
         }
       ],
       "approved": true,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-11T06:54:19Z",
+      "published_date": "2026-12-11",
+      "ig_media_id": "18437842465149623",
+      "permalink": "https://www.instagram.com/p/DgzIaGflgOG/"
     },
     {
       "id": "2026-11-10-quantitative-easing",
