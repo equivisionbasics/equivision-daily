@@ -1763,7 +1763,11 @@
         }
       ],
       "approved": true,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-12T06:51:49Z",
+      "published_date": "2026-12-12",
+      "ig_media_id": "18121224398598392",
+      "permalink": "https://www.instagram.com/p/Dg1s6tPDiWF/"
     },
     {
       "id": "2026-11-11-fiscal-policy",
