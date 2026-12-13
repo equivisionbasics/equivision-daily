@@ -1875,7 +1875,11 @@
         }
       ],
       "approved": true,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-13T06:09:32Z",
+      "published_date": "2026-12-13",
+      "ig_media_id": "18362452588171998",
+      "permalink": "https://www.instagram.com/p/Dg4M30gDsbW/"
     },
     {
       "id": "2026-11-12-monetary-policy",
