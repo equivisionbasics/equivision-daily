@@ -2246,7 +2246,11 @@
         }
       ],
       "approved": true,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-16T06:52:16Z",
+      "published_date": "2026-12-16",
+      "ig_media_id": "18123372869054408",
+      "permalink": "https://www.instagram.com/p/DhAAKcdFYTP/"
     },
     {
       "id": "2026-11-15-stagflation",
