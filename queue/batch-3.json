@@ -2383,7 +2383,11 @@
         }
       ],
       "approved": true,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-17T14:47:44Z",
+      "published_date": "2026-12-17",
+      "ig_media_id": "17932651077439486",
+      "permalink": "https://www.instagram.com/p/DhDbWhzFZR4/"
     },
     {
       "id": "2026-11-16-market-correction",
