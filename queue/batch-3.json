@@ -2519,7 +2519,11 @@
         }
       ],
       "approved": true,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-18T12:19:10Z",
+      "published_date": "2026-12-18",
+      "ig_media_id": "18165935479567163",
+      "permalink": "https://www.instagram.com/p/DhFvJkWFHld/"
     },
     {
       "id": "2026-11-17-bid-ask-spread",
