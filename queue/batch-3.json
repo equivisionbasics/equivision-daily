@@ -2743,7 +2743,11 @@
         }
       ],
       "approved": true,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-20T11:52:25Z",
+      "published_date": "2026-12-20",
+      "ig_media_id": "18129108835943116",
+      "permalink": "https://www.instagram.com/p/DhK1rLtG0g6/"
     },
     {
       "id": "2026-11-19-day-trading",
