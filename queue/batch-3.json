@@ -2888,7 +2888,11 @@
         }
       ],
       "approved": true,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-21T14:42:58Z",
+      "published_date": "2026-12-21",
+      "ig_media_id": "17946460830400027",
+      "permalink": "https://www.instagram.com/p/DhNt_QmFnbR/"
     },
     {
       "id": "2026-11-20-margin-trading",
