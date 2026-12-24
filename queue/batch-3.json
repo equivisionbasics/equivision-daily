@@ -3230,7 +3230,11 @@
         }
       ],
       "approved": true,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-24T13:33:47Z",
+      "published_date": "2026-12-24",
+      "ig_media_id": "18129954283711329",
+      "permalink": "https://www.instagram.com/p/DhVUdRTll7F/"
     },
     {
       "id": "2026-11-23-hedge-fund",
