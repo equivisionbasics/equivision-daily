@@ -3341,7 +3341,11 @@
         }
       ],
       "approved": true,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-25T13:24:34Z",
+      "published_date": "2026-12-25",
+      "ig_media_id": "18127250048470604",
+      "permalink": "https://www.instagram.com/p/DhX4MjFljWC/"
     },
     {
       "id": "2026-11-24-private-equity",
